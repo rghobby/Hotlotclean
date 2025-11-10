@@ -1,0 +1,11 @@
+@tailwind base;@tailwind components;@tailwind utilities;
+:root{color-scheme:light} body{@apply bg-brand-bg text-slate-900}
+.container{@apply mx-auto max-w-7xl px-5}
+.card{@apply rounded-2xl border border-slate-200 bg-white shadow-sm}
+.btn{@apply inline-flex items-center justify-center rounded-xl px-4 py-2 text-sm font-medium transition}
+.btn-primary{@apply bg-brand-navy text-white hover:bg-slate-800}
+.btn-outline{@apply border border-slate-300 bg-white hover:bg-slate-50}
+.badge{@apply inline-flex items-center gap-1 rounded-full border px-2.5 py-0.5 text-xs}
+.input{@apply w-full rounded-xl border border-slate-300 bg-white px-3 py-2 text-sm outline-none focus:ring-2 focus:ring-brand-teal}
+.label{@apply text-sm font-medium text-slate-700}
+h1{@apply text-3xl font-bold tracking-tight} h2{@apply text-xl font-semibold}

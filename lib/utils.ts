@@ -1,0 +1,1 @@
+import { clsx } from 'clsx'; import { twMerge } from 'tailwind-merge'; export function cn(...i:any[]){return twMerge(clsx(i))} export function clamp01(x:number){return Math.max(0,Math.min(1,x))}
